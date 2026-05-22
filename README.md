@@ -18,6 +18,14 @@ Desenvolvedor e Engenheiro de Dados focado em pipelines de larga escala, arquite
 
 ---
 
+## Projetos em Destaque
+
+- **[etl-despesas-publicas](https://github.com/CaioMatheus-cpu/etl-despesas-publicas)** — Pipeline de engenharia de dados (ETL batch) que extrai despesas públicas da Câmara dos Deputados, modela em PostgreSQL (esquema estrela) e expõe views analíticas para BI. Python · Docker · CI no GitHub Actions.
+- **[REVCA](https://github.com/CaioMatheus-cpu/REVCA)** — Software de controle de robô competitivo FTC (equipe Rev Atom), com subsistemas em PIDF, autônomo e TeleOp. Java · NextFTC · PedroPathing.
+- **[meu-pequeno-jardim-app](https://github.com/CaioMatheus-cpu/meu-pequeno-jardim-app)** — App mobile de educação emocional infantil: "jardim de emoções" com diário, calendário e área dos pais. React Native · Expo · TypeScript.
+
+---
+
 ## Stack & Tecnologias
 
 ### Linguagens
